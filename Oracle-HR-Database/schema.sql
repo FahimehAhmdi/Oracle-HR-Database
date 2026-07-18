@@ -7,7 +7,8 @@ CREATE TABLE Job (
 
 CREATE TABLE Department (
     department_id NUMBER PRIMARY KEY,
-    department_name VARCHAR2(50) NOT NULL
+    department_name VARCHAR2(50) NOT NULL,
+    city VARCHAR2(50)
 );
 
 CREATE TABLE Employee (

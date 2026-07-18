@@ -1,3 +1,15 @@
+CREATE TABLE Job (
+    job_id NUMBER PRIMARY KEY,
+    job_title VARCHAR2(50),
+    min_salary NUMBER,
+    max_salary NUMBER
+);
+
+CREATE TABLE Department (
+    department_id NUMBER PRIMARY KEY,
+    department_name VARCHAR2(50) NOT NULL
+);
+
 CREATE TABLE Employee (
     employee_id NUMBER PRIMARY KEY,
     first_name VARCHAR2(30),
@@ -15,13 +27,4 @@ CREATE TABLE Employee (
     CONSTRAINT fk_job
         FOREIGN KEY (job_id)
         REFERENCES Job(job_id)
-);
-
-
-
-CREATE TABLE Job (
-    job_id NUMBER PRIMARY KEY,
-    job_title VARCHAR2(50),
-    min_salary NUMBER,
-    max_salary NUMBER
 );
